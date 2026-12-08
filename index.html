@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Kay's portfolio — virtual assistance, administrative support, and coordination.">
-  <meta name="theme-color" content="#087fbd">
+  <meta name="theme-color" content="#1B3F8D">
   <title>Kay | Virtual Assistant & Administrative Support</title>
   <style>
     :root{
-      --blue:#078fd3;--blue-deep:#086b9f;--aqua:#72e5d0;--aqua-pale:#e8faf6;
+      --blue:#1B3F8D;--blue-deep:#142D66;--aqua:#72e5d0;--aqua-pale:#e8faf6;
       --ink:#183447;--muted:#617482;--paper:#fbfdfe;--white:#fff;
       --line:#e2edf1;--soft-blue:#edf8fd;--shadow:0 18px 50px rgba(23,75,101,.09);
       --serif:Georgia,"Times New Roman",serif;
@@ -29,7 +29,7 @@
     .hero{position:relative;overflow:hidden;padding:82px 0 88px;background:linear-gradient(115deg,#f5fbfe 0%,#fff 57%,#eafaf7 100%)}
     .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
     .hero:before{width:390px;height:390px;right:-130px;top:-190px;background:rgba(114,229,208,.22)}
-    .hero:after{width:250px;height:250px;left:-155px;bottom:-150px;border:38px solid rgba(7,143,211,.08)}
+    .hero:after{width:250px;height:250px;left:-155px;bottom:-150px;border:38px solid rgba(27,63,141,.08)}
     .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:74px;align-items:center}
     .eyebrow,.section-tag{font-size:.75rem;text-transform:uppercase;letter-spacing:2.2px;font-weight:850;color:var(--blue)}
     .eyebrow:before{content:"";display:inline-block;width:27px;height:2px;background:var(--aqua);vertical-align:middle;margin:0 10px 3px 0}
@@ -37,7 +37,7 @@
     .hero h1 em{font-style:normal;color:var(--blue)}
     .lead{font-size:1.1rem;line-height:1.8;color:var(--muted);max-width:600px}
     .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;background:var(--blue);color:white;font-weight:750;box-shadow:0 8px 20px rgba(7,143,211,.18);transition:transform .2s,background .2s}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;background:var(--blue);color:white;font-weight:750;box-shadow:0 8px 20px rgba(27,63,141,.18);transition:transform .2s,background .2s}
     .btn:hover{transform:translateY(-2px);background:var(--blue-deep)}
     .btn.alt{background:white;color:var(--ink);border:1px solid var(--line);box-shadow:none}
     .portrait-wrap{position:relative;max-width:410px;margin:0 auto}
@@ -53,7 +53,7 @@
     .about-panel{padding:38px;border-radius:24px;background:linear-gradient(145deg,var(--soft-blue),var(--aqua-pale));border:1px solid #dceff2}
     .about-panel .quote-mark{font-family:var(--serif);font-size:4rem;line-height:.8;color:var(--blue)}
     .about-panel p{font-family:var(--serif);font-size:1.55rem;line-height:1.4;margin:15px 0 0;color:var(--ink)}
-    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.skill-chips{margin-top:0;max-width:940px}.skill-chips .chip{background:#f5f7fc;border-color:#e1e7f3;color:#29446f;padding:9px 15px}
     .chip{padding:7px 13px;border-radius:22px;background:#f0f8fb;border:1px solid #e0eef3;color:#426276;font-size:.84rem;font-weight:700}
     .soft-section{background:#f2f9fc}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
@@ -80,7 +80,7 @@
     .gallery img{display:block;width:100%;height:320px;object-fit:cover;border-radius:13px}
     .gallery figcaption{padding:14px 10px 7px;font-weight:800}
     .gallery figcaption small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
-    .contact-shell{padding:48px;border-radius:26px;background:linear-gradient(115deg,#086b9f,#078fd3 65%,#38cbbd);color:white;position:relative;overflow:hidden}
+    .contact-shell{padding:48px;border-radius:26px;background:linear-gradient(115deg,#142D66,#1B3F8D 65%,#72e5d0);color:white;position:relative;overflow:hidden}
     .contact-shell:after{content:"";position:absolute;width:260px;height:260px;border:35px solid rgba(255,255,255,.12);border-radius:50%;right:-75px;top:-105px}
     .contact-shell>*{position:relative;z-index:1}
     .contact-shell .section-tag{color:#bff9ed}
@@ -101,7 +101,7 @@
   </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#">kay<span>.</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#beyond">Beyond Work</a><a class="nav-cta" href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="#">kay<span>.</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#beyond">Beyond Work</a><a class="nav-cta" href="#contact">Contact</a></nav></div></header>
 <main>
   <section class="hero"><div class="wrap hero-grid">
     <div><div class="eyebrow">Virtual Assistant · Administrative Support</div><h1>Hi, I'm <em>Kay.</em><br>Here to make work feel lighter.</h1><p class="lead">I'm an Administrative & Customer Support Professional with 7+ years of experience across scheduling, records management, purchasing, reporting, and environmental compliance. I bring clear communication, reliability, and careful attention to detail to every task.</p><div class="actions"><a class="btn" href="#contact">Let's connect&nbsp; ↗</a><a class="btn alt" href="#services">Explore my services</a></div></div>
@@ -119,6 +119,12 @@
       <article class="card"><div class="icon">💬</div><h3>Customer Communication</h3><p>Professional, courteous customer support and clear written communication.</p></article>
       <article class="card"><div class="icon">📊</div><h3>Reports & Data Organization</h3><p>Organizing information, maintaining trackers, and preparing clear, easy-to-follow reports.</p></article>
       <article class="card"><div class="icon">✦</div><h3>Creative Assistance</h3><p>Simple content support, presentation preparation, and practical visual organization.</p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap"><div class="section-head"><div class="section-tag">My strengths</div><h2 class="section-title">The skills I bring to the table.</h2><p class="intro">A practical mix of people skills, organization, and operational experience that I can bring to a remote support role.</p></div>
+    <div class="chips skill-chips">
+      <span class="chip">Customer &amp; Client Support</span><span class="chip">Scheduling &amp; Coordination</span><span class="chip">Data Entry</span><span class="chip">Records Management</span><span class="chip">Purchasing Coordination</span><span class="chip">Inventory Tracking</span><span class="chip">Reports &amp; Documentation</span><span class="chip">Professional Communication</span><span class="chip">Adaptability &amp; Fast Learning</span><span class="chip">Task &amp; Time Management</span><span class="chip">Logistics Support</span>
     </div>
   </div></section>
   <section id="experience"><div class="wrap"><div class="section-head"><div class="section-tag">My background</div><h2 class="section-title">Experience that shaped how I work.</h2></div>
